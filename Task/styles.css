@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  padding: 40px 0;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 28px 24px 30px;
+  /* border-radius: 12px; container is softly rounded */
+}
+
+/* ================= TITLE ================= */
+
+.title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.title {
+  color: #ff5c8a;
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: #dcdcdc; /* no radius needed */
+}
+
+/* ================= CARD ================= */
+
+.card {
+  border: 1.5px solid #dcdcdc;
+  /* border-radius: 10px; cards must be rounded */
+  padding: 16px;
+  margin-bottom: 16px;
+  position: relative;
+  background: #ffffff;
+}
+
+.card.active {
+  border: 2.5px solid #ff5c8a;
+  background: #fff5f8;
+}
+
+/* ================= CARD HEADER ================= */
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.card-header input[type="radio"] {
+  margin-top: 4px;
+  accent-color: #ff5c8a; /* keep native shape */
+}
+
+/* LEFT INFO */
+
+.unit-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.unit-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.unit-row strong {
+  font-size: 16px;
+}
+
+/* BADGE */
+
+.badge {
+  background: #ff5c8a;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px; /* small, subtle */
+}
+
+/* SUB TEXT */
+
+.sub-text {
+  font-size: 13px;
+  color: #666666;
+  margin-top: 2px;
+}
+
+/* PRICE (NO BORDER / NO RADIUS) */
+
+.price {
+  margin-left: auto;
+  min-width: 90px;
+  text-align: left;
+}
+
+.price strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.strike {
+  display: block;
+  font-size: 11px;
+  color: #b5b5b5;
+  text-decoration: line-through;
+  margin-top: 2px;
+}
+
+/* ================= POPULAR TAG ================= */
+.popular-ribbon {
+  position: relative;
+  left: 209.11px;
+  top: -18.5px;
+  right: 50%;
+  transform: translateX(50%);
+
+  background: #ff7a8f;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  padding: 10px 10px;
+  border-radius: 0px 0px 6px 6px;
+  z-index: 5;
+}
+
+/* LEFT FOLD */
+.popular-ribbon::before {
+  content: "";
+  position: absolute;
+  left: -8.5px;
+  top: 0;
+
+  width: 0;
+  height: 0;
+  border-top: 9px solid transparent;
+  border-bottom: 0 solid transparent;
+  border-right: 9px solid #e45d73;
+}
+
+/* RIGHT FOLD */
+.popular-ribbon::after {
+  content: "";
+  position: absolute;
+  right: -8.5px;
+  top: 0;
+
+  width: 0;
+  height: 0;
+  border-top: 9px solid transparent;
+  border-bottom: 0px solid transparent;
+  border-left: 9px solid #e45d73;
+}
+
+
+.expand {
+  margin-top: 14px;
+  display: none;
+}
+
+.card.active .expand {
+  display: block;
+}
+
+/* HEADERS ABOVE DROPDOWNS */
+
+.expand-header {
+  display: grid;
+  grid-template-columns: 34px 90px 110px;
+  font-size: 13px;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.expand-header span:first-child {
+  visibility: hidden;
+}
+
+/* ROWS */
+
+.row {
+  display: grid;
+  grid-template-columns: 24px 70px 90px;
+  gap: 6px;
+  margin-bottom: 6px;
+  /* margin-left: 12px; */
+  align-items: center;
+  font-size: 12px;
+}
+
+/* DROPDOWNS — SLIGHT RADIUS ONLY */
+
+select {
+  width: 100%;
+  height: 26px;
+  padding: 2px 6px;
+  font-size: 12px;
+  border-radius: 4px; /* subtle, not bubbly */
+  border: 1px solid #cfcfcf;
+  background: #ffffff;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 16px;
+  font-size: 14px;
+}
+
+.free {
+  color: #ff5c8a;
+  font-weight: 500;
+}
+
+.total {
+  font-weight: 600;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+  width: 100%;
+  height: 40px;
+  background: #ff5c8a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px; /* button rounded, not extreme */
+  font-size: 14px;
+  font-weight: 370;
+  cursor: pointer;
+}
+
+/* ================= POWERED ================= */
+
+.powered {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #999999;
+  text-align: right;
+}

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BOGO Offer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <!-- TITLE -->
+  <div class="title-wrapper">
+    <span class="line"></span>
+    <h2 class="title">YAY! It’s BOGO</h2>
+    <span class="line"></span>
+  </div>
+
+  <!-- 1 UNIT -->
+  <div class="card" data-price="10">
+    <label class="card-header">
+      <input type="radio" name="unit" />
+      <div class="info">
+        <div class="top">
+          <strong>1 Unit</strong>
+          <span class="badge">10% Off</span>
+        </div>
+        <div class="sub-text">Standard Price</div>
+      </div>
+      <div class="price">
+        <strong>$10.00 USD</strong>
+        <span class="strike">$24.00 USD</span>
+      </div>
+    </label>
+
+    <div class="expand">
+      <div class="expand-header">
+        <span></span>
+        <span>Size</span>
+        <span>Colour</span>
+      </div>
+
+      <div class="row">
+        <span>#1</span>
+        <select><option>S</option></select>
+        <select><option>Black</option></select>
+      </div>
+
+      <div class="row">
+        <span>#2</span>
+        <select><option>S</option></select>
+        <select><option>Colour</option></select>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 UNIT -->
+  <div class="card active popular" data-price="18">
+     <span class="popular-ribbon">MOST POPULAR</span>
+
+    <label class="card-header">
+      <input type="radio" name="unit" checked />
+      <div class="info">
+        <div class="top">
+          <strong>2 Unit</strong>
+          <span class="badge">20% Off</span>
+        </div>
+      </div>
+      <div class="price">
+        <strong>$18.00 USD</strong>
+        <span class="strike">$24.00 USD</span>
+      </div>
+    </label>
+
+    <div class="expand">
+      <div class="expand-header">
+        <span></span>
+        <span>Size</span>
+        <span>Colour</span>
+      </div>
+
+      <div class="row">
+        <span style="margin-left: 10px;">#1</span>
+        <select><option>S</option></select>
+        <select><option>Black</option></select>
+      </div>
+
+      <div class="row">
+        <span style="margin-left: 10px; ">#2</span>
+        <select><option>S</option></select>
+        <select><option>Colour</option></select>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 UNIT -->
+  <div class="card" data-price="24">
+    <label class="card-header">
+      <input type="radio" name="unit" />
+      <div class="info">
+        <div class="top">
+          <strong>3 Unit</strong>
+          <span class="badge">30% Off</span>
+        </div>
+      </div>
+      <div class="price">
+        <strong>$24.00 USD</strong>
+        <span class="strike">$24.00 USD</span>
+      </div>
+    </label>
+
+    <div class="expand">
+      <div class="expand-header">
+        <span></span>
+        <span>Size</span>
+        <span>Colour</span>
+      </div>
+
+      <div class="row">
+        <span>#1</span>
+        <select><option>S</option></select>
+        <select><option>Black</option></select>
+      </div>
+
+      <div class="row">
+        <span>#2</span>
+        <select><option>S</option></select>
+        <select><option>Colour</option></select>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span class="free">Free Delivery</span>
+    <span class="total">Total : $18.00 USD</span>
+  </div>
+
+  <button class="btn">＋ Add to Cart</button>
+  <div class="powered">@ Powered by Pumper</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
